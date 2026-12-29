@@ -1,0 +1,21 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# SOC triage component library
+
+These components are used to build the SOC triage console. They are made for people who read alert screens for eight hours at a time.
+
+## Rules
+
+- **Colour is never the only sign.** Severity has a word and bars. Status has a word and a dot shape.
+- **Use a token, not a raw value.** Every colour, size and space comes from `src/design/tokens.ts`.
+- **One primary button per screen or dialog.** It marks the action most analysts need next.
+- **Show the key.** If an action has a shortcut, pass it to the button so people learn it while they work.
+- **Say what happened and what to do.** Empty and error states always include the next step.
+
+## Change a token
+
+1. Edit `src/design/tokens.ts`.
+2. Run `npm run tokens` to update the CSS and the Figma token file.
+3. Run `npm run test:contrast`. It fails if any colour pair drops below WCAG 2.2 AA.

@@ -1,0 +1,71 @@
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-left: calc(-1 * var(--space-3));
+}
+
+.position {
+  margin-left: auto;
+  color: var(--color-text-secondary);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24rem;
+  align-items: start;
+  gap: var(--space-4);
+}
+
+.column {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.hint {
+  margin-bottom: var(--space-3);
+  color: var(--color-text-secondary);
+}
+
+.description {
+  max-width: 70ch;
+}
+
+.steps {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: 1.25rem;
+  list-style: decimal;
+}
+
+.steps li::marker {
+  color: var(--color-text-muted);
+}
+
+.tasks {
+  display: grid;
+  gap: var(--space-1);
+}
+
+@media (max-width: 63.99rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 40rem) {
+  .navigation {
+    flex-wrap: wrap;
+  }
+
+  /* Wide enough to move "Previous" and "Next" to their own line. */
+  .position {
+    flex: 1 0 60%;
+    text-align: right;
+  }
+
+  .position ~ button {
+    flex: 1;
+  }
+}

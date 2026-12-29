@@ -1,0 +1,73 @@
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+/* The scroll bar is in the margin of the page, so the panels end at the same line as the numbers above. */
+@media (min-width: 40.01rem) and (min-height: 40rem) {
+  .details {
+    margin-right: calc(-1 * var(--space-5));
+    padding-right: calc(var(--space-5) - 0.5rem);
+    scrollbar-gutter: stable;
+  }
+
+  .details::-webkit-scrollbar {
+    width: 0.5rem;
+  }
+
+  .details::-webkit-scrollbar-thumb {
+    border-radius: 0.25rem;
+    background: var(--color-border-control);
+  }
+}
+
+.details:focus-visible {
+  outline-offset: -2px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: var(--space-4);
+}
+
+@media (max-width: 63.99rem) {
+  .tiles {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .tiles > * {
+    grid-column: span 2;
+  }
+
+  .tiles > :nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 48rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 40rem) {
+  .tiles {
+    gap: var(--space-3);
+  }
+
+  .tiles > :nth-child(n + 2) {
+    grid-column: span 3;
+  }
+
+  .tiles > :first-child {
+    grid-column: 1 / -1;
+  }
+}

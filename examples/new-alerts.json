@@ -1,0 +1,32 @@
+{
+  "alerts": [
+    {
+      "title": "Unknown service installed on SRV-APP03",
+      "description": "A service with a random name was installed and started on an application server.",
+      "severity": "high",
+      "source": "endpoint",
+      "rule": "Unknown service installed",
+      "createdAt": "2026-12-22T09:12:00Z",
+      "host": "SRV-APP03",
+      "ip": "10.10.1.16",
+      "user": "svc-deploy",
+      "nextSteps": ["Check whether a deployment was planned.", "Compare the file hash with known tools."],
+      "evidence": [
+        {
+          "at": "2026-12-22T09:11:40Z",
+          "type": "process",
+          "summary": "Service qkzpt installed",
+          "fields": { "Service": "qkzpt", "Path": "C:\\Windows\\Temp\\qkzpt.exe", "Start type": "Automatic" }
+        }
+      ]
+    },
+    {
+      "title": "Large upload to an unknown file-sharing site",
+      "severity": "medium",
+      "source": "network",
+      "createdAt": "2026-12-22T09:20:00Z",
+      "host": "WS-LEGAL-019",
+      "user": "s.brennan"
+    }
+  ]
+}

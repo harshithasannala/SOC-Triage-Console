@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-static/
+dist-storybook/
+data/
+release/
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+!.env.static

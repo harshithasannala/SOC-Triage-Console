@@ -1,0 +1,22 @@
+.skeleton {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+}
+
+.line {
+  height: 1.25rem;
+  border-radius: var(--radius-small);
+  background: var(--color-raised);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+.line:nth-child(3n) {
+  width: 72%;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}

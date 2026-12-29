@@ -1,0 +1,37 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+
+.dot {
+  width: 0.625rem;
+  height: 0.625rem;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+}
+
+.new,
+.open {
+  color: var(--color-status-new);
+  font-weight: 500;
+}
+
+.in_progress,
+.contained {
+  color: var(--color-status-progress);
+}
+
+.in_progress .dot,
+.contained .dot {
+  background: linear-gradient(90deg, currentcolor 50%, transparent 50%);
+}
+
+.closed {
+  color: var(--color-status-closed);
+}
+
+.closed .dot {
+  background: currentcolor;
+}

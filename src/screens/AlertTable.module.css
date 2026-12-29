@@ -1,0 +1,253 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border-subtle);
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* The column names are as large as the values, and stand out by weight and background. */
+.table thead {
+  background: var(--color-raised);
+}
+
+.table th {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+/* A click anywhere on a row follows its link, so only rows with a link light up. */
+.table tbody tr {
+  position: relative;
+}
+
+.table tbody tr:has(a):hover {
+  background: var(--color-raised);
+}
+
+.table tbody a::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}
+
+.table .check {
+  width: 2.5rem;
+  padding-right: 0;
+}
+
+.table .check input {
+  position: relative;
+  z-index: 1;
+}
+
+/* The checkbox stays above the link of the row, and its whole cell can be clicked. */
+@media (min-width: 64rem) {
+  .table .check {
+    position: relative;
+    z-index: 1;
+  }
+
+  .table .check label {
+    position: static;
+  }
+
+  .table .check label::before {
+    position: absolute;
+    inset: 0;
+    content: '';
+  }
+}
+
+.table tbody .selected {
+  background: var(--color-accent-tint);
+}
+
+.active td:first-child {
+  box-shadow: inset 3px 0 0 var(--color-accent);
+}
+
+.alert {
+  width: 36%;
+}
+
+/* Very long words break instead of making the table wider than the screen. */
+.alert,
+.case,
+.host {
+  min-width: 11.5rem;
+  overflow-wrap: anywhere;
+}
+
+.host {
+  min-width: 6rem;
+}
+
+.link {
+  color: var(--color-text);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.secondary {
+  display: block;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-small);
+}
+
+.muted {
+  color: var(--color-text-secondary);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.cellLabel {
+  display: none;
+}
+
+/* Below 64rem there is no room for the columns, so every row becomes a card.
+   The tables have explicit roles, because changing "display" can remove them. */
+@media (max-width: 63.99rem) {
+  .cards,
+  .cards thead,
+  .cards tbody {
+    display: block;
+  }
+
+  .cards thead tr {
+    display: flex;
+  }
+
+  .cards thead th:not(.check) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .cards thead .check {
+    width: 100%;
+  }
+
+  .cards thead .check :global(.visually-hidden) {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+
+  .cards tbody tr {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-3);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .cards tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .cards tbody td {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .cards .cellLabel {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-small);
+  }
+
+  .cards tbody .check {
+    position: absolute;
+    top: var(--space-3);
+    left: var(--space-3);
+    z-index: 1;
+    width: auto;
+  }
+
+  /* The checkbox stays above the link of the card, with room for a finger. */
+  .cards tbody .check label::before {
+    position: absolute;
+    inset: -0.625rem;
+    content: '';
+  }
+
+  .cards .check + td {
+    padding-left: 2.25rem;
+  }
+
+  .cards .severity {
+    grid-column: 1 / 4;
+    grid-row: 1;
+  }
+
+  .cards .status {
+    grid-column: 4 / -1;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .cards .alert,
+  .cards .case {
+    grid-column: 1 / -1;
+    width: auto;
+  }
+
+  .active td:first-child {
+    box-shadow: none;
+  }
+
+  .cards .active {
+    box-shadow: inset 3px 0 0 var(--color-accent);
+  }
+}
+
+@media (max-width: 40rem) {
+  .cards tbody tr {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cards .severity {
+    grid-column: 1;
+  }
+
+  .cards .status {
+    grid-column: 2;
+  }
+
+  .cards .link {
+    font-size: 1rem;
+  }
+
+  /* The alert itself shows its source. Leaving it out here keeps the cards short. */
+  .cards .source {
+    display: none;
+  }
+
+  /* A panel already has space around it. */
+  .inPanel tbody tr {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .cards .active {
+    box-shadow: none;
+  }
+}

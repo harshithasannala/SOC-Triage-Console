@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#fff"/>
+<rect x="0" y="0" width="1200" height="52" fill="#e5e7ea" stroke="#9aa1a9"/>
+<text x="24" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="16" font-weight="600">SOC triage</text><text x="140" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Dashboard</text><text x="240" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Alert queue</text><text x="350" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Cases</text><text x="1060" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Analyst</text>
+<text x="24" y="92" fill="#30363c" font-family="IBM Plex Sans" font-size="22" font-weight="600">Case title</text>
+<text x="24" y="66" fill="#30363c" font-family="IBM Plex Sans" font-size="13" font-weight="400">Severity, status, ID</text>
+<rect x="1020" y="72" width="156" height="30" fill="none" stroke="#9aa1a9"/>
+<text x="1032" y="92" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Case status</text>
+<rect x="24" y="120" width="1152" height="240" fill="none" stroke="#9aa1a9"/>
+<text x="40" y="146" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Alerts in this case (same table as the queue)</text>
+<rect x="40" y="160" width="1120" height="48" fill="none" stroke="#9aa1a9"/><text x="56" y="189" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Severity      Title and ID                    Host, user            Status            Assignee</text>
+<rect x="40" y="208" width="1120" height="48" fill="none" stroke="#9aa1a9"/><text x="56" y="237" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Severity      Title and ID                    Host, user            Status            Assignee</text>
+<rect x="40" y="256" width="1120" height="48" fill="none" stroke="#9aa1a9"/><text x="56" y="285" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Severity      Title and ID                    Host, user            Status            Assignee</text>
+<rect x="40" y="304" width="1120" height="48" fill="none" stroke="#9aa1a9"/><text x="56" y="333" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Severity      Title and ID                    Host, user            Status            Assignee</text>
+<rect x="24" y="376" width="780" height="90" fill="none" stroke="#9aa1a9"/>
+<text x="40" y="402" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Summary</text>
+<rect x="24" y="482" width="780" height="180" fill="none" stroke="#9aa1a9"/>
+<text x="40" y="508" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Notes</text>
+<rect x="820" y="376" width="356" height="130" fill="none" stroke="#9aa1a9"/>
+<text x="836" y="402" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Tasks</text>
+<text x="836" y="428" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">[x] Confirm the scope</text>
+<text x="836" y="452" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">[ ] Contain accounts and hosts</text>
+<rect x="820" y="522" width="356" height="140" fill="none" stroke="#9aa1a9"/>
+<text x="836" y="548" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Details: owner, all hosts, all users</text>
+</svg>

@@ -1,0 +1,31 @@
+.list {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.row dt {
+  color: var(--color-text-muted);
+}
+
+.row dd {
+  overflow-wrap: anywhere;
+}
+
+.mono dd {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-small);
+}
+
+/* Phones: codes and paths get the whole width, under their label. */
+@media (max-width: 40rem) {
+  .mono .row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}

@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1238" viewBox="0 0 1200 1238">
+<rect width="1200" height="1238" fill="#0f1418"/>
+<text x="40" y="60" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="28" font-weight="600">SOC triage components</text>
+<text x="40" y="110" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="18" font-weight="600">Colour tokens</text>
+<g id="color/canvas">
+<rect x="40" y="130" width="144" height="44" rx="4" fill="#0f1418" stroke="#70818f"/>
+<text x="40" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">canvas</text>
+<text x="40" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#0f1418</text>
+</g>
+<g id="color/surface">
+<rect x="200" y="130" width="144" height="44" rx="4" fill="#161d23" stroke="#70818f"/>
+<text x="200" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">surface</text>
+<text x="200" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#161d23</text>
+</g>
+<g id="color/raised">
+<rect x="360" y="130" width="144" height="44" rx="4" fill="#1f2830" stroke="#70818f"/>
+<text x="360" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">raised</text>
+<text x="360" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#1f2830</text>
+</g>
+<g id="color/hover">
+<rect x="520" y="130" width="144" height="44" rx="4" fill="#26323b" stroke="#70818f"/>
+<text x="520" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">hover</text>
+<text x="520" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#26323b</text>
+</g>
+<g id="color/border-subtle">
+<rect x="680" y="130" width="144" height="44" rx="4" fill="#2c3842" stroke="#70818f"/>
+<text x="680" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">border-subtle</text>
+<text x="680" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#2c3842</text>
+</g>
+<g id="color/border-control">
+<rect x="840" y="130" width="144" height="44" rx="4" fill="#70818f" stroke="#70818f"/>
+<text x="840" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">border-control</text>
+<text x="840" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#70818f</text>
+</g>
+<g id="color/text">
+<rect x="1000" y="130" width="144" height="44" rx="4" fill="#e3e9ed" stroke="#70818f"/>
+<text x="1000" y="192" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">text</text>
+<text x="1000" y="208" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#e3e9ed</text>
+</g>
+<g id="color/text-secondary">
+<rect x="40" y="222" width="144" height="44" rx="4" fill="#b3bfc8" stroke="#70818f"/>
+<text x="40" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">text-secondary</text>
+<text x="40" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#b3bfc8</text>
+</g>
+<g id="color/text-muted">
+<rect x="200" y="222" width="144" height="44" rx="4" fill="#94a3af" stroke="#70818f"/>
+<text x="200" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">text-muted</text>
+<text x="200" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#94a3af</text>
+</g>
+<g id="color/accent">
+<rect x="360" y="222" width="144" height="44" rx="4" fill="#62cbb8" stroke="#70818f"/>
+<text x="360" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">accent</text>
+<text x="360" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#62cbb8</text>
+</g>
+<g id="color/accent-hover">
+<rect x="520" y="222" width="144" height="44" rx="4" fill="#82d9c9" stroke="#70818f"/>
+<text x="520" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">accent-hover</text>
+<text x="520" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#82d9c9</text>
+</g>
+<g id="color/accent-tint">
+<rect x="680" y="222" width="144" height="44" rx="4" fill="#17352f" stroke="#70818f"/>
+<text x="680" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">accent-tint</text>
+<text x="680" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#17352f</text>
+</g>
+<g id="color/on-accent">
+<rect x="840" y="222" width="144" height="44" rx="4" fill="#0b1f1b" stroke="#70818f"/>
+<text x="840" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">on-accent</text>
+<text x="840" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#0b1f1b</text>
+</g>
+<g id="color/focus">
+<rect x="1000" y="222" width="144" height="44" rx="4" fill="#f2f6f8" stroke="#70818f"/>
+<text x="1000" y="284" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">focus</text>
+<text x="1000" y="300" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#f2f6f8</text>
+</g>
+<g id="color/success">
+<rect x="40" y="314" width="144" height="44" rx="4" fill="#86d39c" stroke="#70818f"/>
+<text x="40" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">success</text>
+<text x="40" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#86d39c</text>
+</g>
+<g id="color/success-tint">
+<rect x="200" y="314" width="144" height="44" rx="4" fill="#18301f" stroke="#70818f"/>
+<text x="200" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">success-tint</text>
+<text x="200" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#18301f</text>
+</g>
+<g id="color/danger">
+<rect x="360" y="314" width="144" height="44" rx="4" fill="#ff9990" stroke="#70818f"/>
+<text x="360" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">danger</text>
+<text x="360" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#ff9990</text>
+</g>
+<g id="color/danger-hover">
+<rect x="520" y="314" width="144" height="44" rx="4" fill="#ffb3ac" stroke="#70818f"/>
+<text x="520" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">danger-hover</text>
+<text x="520" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#ffb3ac</text>
+</g>
+<g id="color/danger-tint">
+<rect x="680" y="314" width="144" height="44" rx="4" fill="#3b1f1f" stroke="#70818f"/>
+<text x="680" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">danger-tint</text>
+<text x="680" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#3b1f1f</text>
+</g>
+<g id="color/on-danger">
+<rect x="840" y="314" width="144" height="44" rx="4" fill="#2a0d0b" stroke="#70818f"/>
+<text x="840" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">on-danger</text>
+<text x="840" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#2a0d0b</text>
+</g>
+<g id="color/warning">
+<rect x="1000" y="314" width="144" height="44" rx="4" fill="#edc95f" stroke="#70818f"/>
+<text x="1000" y="376" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">warning</text>
+<text x="1000" y="392" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#edc95f</text>
+</g>
+<g id="color/warning-tint">
+<rect x="40" y="406" width="144" height="44" rx="4" fill="#332c17" stroke="#70818f"/>
+<text x="40" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">warning-tint</text>
+<text x="40" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#332c17</text>
+</g>
+<g id="color/critical">
+<rect x="200" y="406" width="144" height="44" rx="4" fill="#ff9990" stroke="#70818f"/>
+<text x="200" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">critical</text>
+<text x="200" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#ff9990</text>
+</g>
+<g id="color/critical-tint">
+<rect x="360" y="406" width="144" height="44" rx="4" fill="#43201f" stroke="#70818f"/>
+<text x="360" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">critical-tint</text>
+<text x="360" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#43201f</text>
+</g>
+<g id="color/high">
+<rect x="520" y="406" width="144" height="44" rx="4" fill="#ffb076" stroke="#70818f"/>
+<text x="520" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">high</text>
+<text x="520" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#ffb076</text>
+</g>
+<g id="color/high-tint">
+<rect x="680" y="406" width="144" height="44" rx="4" fill="#3a2819" stroke="#70818f"/>
+<text x="680" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">high-tint</text>
+<text x="680" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#3a2819</text>
+</g>
+<g id="color/medium">
+<rect x="840" y="406" width="144" height="44" rx="4" fill="#edd06f" stroke="#70818f"/>
+<text x="840" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">medium</text>
+<text x="840" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#edd06f</text>
+</g>
+<g id="color/medium-tint">
+<rect x="1000" y="406" width="144" height="44" rx="4" fill="#322d18" stroke="#70818f"/>
+<text x="1000" y="468" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">medium-tint</text>
+<text x="1000" y="484" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#322d18</text>
+</g>
+<g id="color/low">
+<rect x="40" y="498" width="144" height="44" rx="4" fill="#90c0f3" stroke="#70818f"/>
+<text x="40" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">low</text>
+<text x="40" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#90c0f3</text>
+</g>
+<g id="color/low-tint">
+<rect x="200" y="498" width="144" height="44" rx="4" fill="#1b2d40" stroke="#70818f"/>
+<text x="200" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">low-tint</text>
+<text x="200" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#1b2d40</text>
+</g>
+<g id="color/info">
+<rect x="360" y="498" width="144" height="44" rx="4" fill="#b3bfc8" stroke="#70818f"/>
+<text x="360" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">info</text>
+<text x="360" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#b3bfc8</text>
+</g>
+<g id="color/info-tint">
+<rect x="520" y="498" width="144" height="44" rx="4" fill="#28323a" stroke="#70818f"/>
+<text x="520" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">info-tint</text>
+<text x="520" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#28323a</text>
+</g>
+<g id="color/status-new">
+<rect x="680" y="498" width="144" height="44" rx="4" fill="#53ecae" stroke="#70818f"/>
+<text x="680" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">status-new</text>
+<text x="680" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#53ecae</text>
+</g>
+<g id="color/status-progress">
+<rect x="840" y="498" width="144" height="44" rx="4" fill="#f2a864" stroke="#70818f"/>
+<text x="840" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">status-progress</text>
+<text x="840" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#f2a864</text>
+</g>
+<g id="color/status-closed">
+<rect x="1000" y="498" width="144" height="44" rx="4" fill="#85c5f6" stroke="#70818f"/>
+<text x="1000" y="560" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">status-closed</text>
+<text x="1000" y="576" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#85c5f6</text>
+</g>
+<g id="color/response-overdue">
+<rect x="40" y="590" width="144" height="44" rx="4" fill="#ff7886" stroke="#70818f"/>
+<text x="40" y="652" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">response-overdue</text>
+<text x="40" y="668" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#ff7886</text>
+</g>
+<g id="color/response-soon">
+<rect x="200" y="590" width="144" height="44" rx="4" fill="#f2a864" stroke="#70818f"/>
+<text x="200" y="652" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">response-soon</text>
+<text x="200" y="668" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#f2a864</text>
+</g>
+<g id="color/response-taken">
+<rect x="360" y="590" width="144" height="44" rx="4" fill="#6ddaeb" stroke="#70818f"/>
+<text x="360" y="652" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">response-taken</text>
+<text x="360" y="668" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#6ddaeb</text>
+</g>
+<g id="color/response-done">
+<rect x="520" y="590" width="144" height="44" rx="4" fill="#a88af2" stroke="#70818f"/>
+<text x="520" y="652" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">response-done</text>
+<text x="520" y="668" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">#a88af2</text>
+</g>
+<text x="40" y="712" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="18" font-weight="600">Type</text>
+<g id="type/small">
+<text x="40" y="746.8" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="13" font-weight="400">small 13 px</text>
+</g>
+<g id="type/body">
+<text x="40" y="769.1999999999999" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="14" font-weight="400">body 14 px</text>
+</g>
+<g id="type/large">
+<text x="40" y="794.8" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="16" font-weight="400">large 16 px</text>
+</g>
+<g id="type/title">
+<text x="40" y="830" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="22" font-weight="400">title 22 px</text>
+</g>
+<g id="type/figure">
+<text x="40" y="878" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="30" font-weight="400">figure 30 px</text>
+</g>
+<text x="40" y="938" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="18" font-weight="600">Severity badges</text>
+<g id="severity/critical">
+<rect x="40" y="954" width="96" height="24" rx="4" fill="#43201f" stroke="none"/>
+<rect x="48.5" y="969" width="2" height="3" fill="#ff9990" stroke="#ff9990"/>
+<rect x="52.5" y="966.5" width="2" height="5.5" fill="#ff9990" stroke="#ff9990"/>
+<rect x="56.5" y="964" width="2" height="8" fill="#ff9990" stroke="#ff9990"/>
+<rect x="60.5" y="961.5" width="2" height="10.5" fill="#ff9990" stroke="#ff9990"/>
+<text x="71" y="971" fill="#ff9990" font-family="IBM Plex Sans" font-size="13" font-weight="600">Critical</text>
+<text x="40" y="996" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">Contrast 7.0</text>
+</g>
+<g id="severity/high">
+<rect x="160" y="954" width="96" height="24" rx="4" fill="#3a2819" stroke="none"/>
+<rect x="168.5" y="969" width="2" height="3" fill="#ffb076" stroke="#ffb076"/>
+<rect x="172.5" y="966.5" width="2" height="5.5" fill="#ffb076" stroke="#ffb076"/>
+<rect x="176.5" y="964" width="2" height="8" fill="#ffb076" stroke="#ffb076"/>
+<rect x="180.5" y="961.5" width="2" height="10.5" fill="none" stroke="#ffb076"/>
+<text x="191" y="971" fill="#ffb076" font-family="IBM Plex Sans" font-size="13" font-weight="600">High</text>
+<text x="160" y="996" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">Contrast 7.8</text>
+</g>
+<g id="severity/medium">
+<rect x="280" y="954" width="96" height="24" rx="4" fill="#322d18" stroke="none"/>
+<rect x="288.5" y="969" width="2" height="3" fill="#edd06f" stroke="#edd06f"/>
+<rect x="292.5" y="966.5" width="2" height="5.5" fill="#edd06f" stroke="#edd06f"/>
+<rect x="296.5" y="964" width="2" height="8" fill="none" stroke="#edd06f"/>
+<rect x="300.5" y="961.5" width="2" height="10.5" fill="none" stroke="#edd06f"/>
+<text x="311" y="971" fill="#edd06f" font-family="IBM Plex Sans" font-size="13" font-weight="600">Medium</text>
+<text x="280" y="996" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">Contrast 9.1</text>
+</g>
+<g id="severity/low">
+<rect x="400" y="954" width="96" height="24" rx="4" fill="#1b2d40" stroke="none"/>
+<rect x="408.5" y="969" width="2" height="3" fill="#90c0f3" stroke="#90c0f3"/>
+<rect x="412.5" y="966.5" width="2" height="5.5" fill="none" stroke="#90c0f3"/>
+<rect x="416.5" y="964" width="2" height="8" fill="none" stroke="#90c0f3"/>
+<rect x="420.5" y="961.5" width="2" height="10.5" fill="none" stroke="#90c0f3"/>
+<text x="431" y="971" fill="#90c0f3" font-family="IBM Plex Sans" font-size="13" font-weight="600">Low</text>
+<text x="400" y="996" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">Contrast 7.4</text>
+</g>
+<g id="severity/info">
+<rect x="520" y="954" width="96" height="24" rx="4" fill="#28323a" stroke="none"/>
+<rect x="528.5" y="969" width="2" height="3" fill="none" stroke="#b3bfc8"/>
+<rect x="532.5" y="966.5" width="2" height="5.5" fill="none" stroke="#b3bfc8"/>
+<rect x="536.5" y="964" width="2" height="8" fill="none" stroke="#b3bfc8"/>
+<rect x="540.5" y="961.5" width="2" height="10.5" fill="none" stroke="#b3bfc8"/>
+<text x="551" y="971" fill="#b3bfc8" font-family="IBM Plex Sans" font-size="13" font-weight="600">Info</text>
+<text x="520" y="996" fill="#94a3af" font-family="IBM Plex Sans" font-size="12" font-weight="400">Contrast 7.0</text>
+</g>
+<text x="40" y="1038" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="18" font-weight="600">Buttons</text>
+<g id="button/primary">
+<rect x="40" y="1054" width="120" height="32" rx="4" fill="#62cbb8" stroke="none"/>
+<text x="56" y="1075" fill="#0b1f1b" font-family="IBM Plex Sans" font-size="14" font-weight="500">Close alert</text>
+</g>
+<g id="button/secondary">
+<rect x="180" y="1054" width="120" height="32" rx="4" fill="none" stroke="#70818f"/>
+<text x="196" y="1075" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="14" font-weight="500">Assign to me</text>
+</g>
+<g id="button/quiet">
+<rect x="320" y="1054" width="120" height="32" rx="4" fill="none" stroke="none"/>
+<text x="336" y="1075" fill="#62cbb8" font-family="IBM Plex Sans" font-size="14" font-weight="500">Clear filters</text>
+</g>
+<g id="button/danger">
+<rect x="460" y="1054" width="120" height="32" rx="4" fill="#ff9990" stroke="none"/>
+<text x="476" y="1075" fill="#2a0d0b" font-family="IBM Plex Sans" font-size="14" font-weight="500">Reset data</text>
+</g>
+<text x="40" y="1128" fill="#e3e9ed" font-family="IBM Plex Sans" font-size="18" font-weight="600">Field and status</text>
+<g id="field/text">
+<text x="40" y="1158" fill="#b3bfc8" font-family="IBM Plex Sans" font-size="13" font-weight="500">Search</text>
+<rect x="40" y="1166" width="260" height="32" rx="4" fill="#0f1418" stroke="#70818f"/>
+<text x="50" y="1187" fill="#94a3af" font-family="IBM Plex Sans" font-size="14" font-weight="400">Title, host, user, IP or ID</text>
+</g>
+<g id="status/New">
+<circle cx="345" cy="1182" r="4" fill="none" stroke="#53ecae" stroke-width="2"/>
+<text x="358" y="1187" fill="#53ecae" font-family="IBM Plex Sans" font-size="14" font-weight="400">New</text>
+</g>
+<g id="status/In progress">
+<circle cx="475" cy="1182" r="4" fill="none" stroke="#f2a864" stroke-width="2"/>
+<path d="M475 1178a4 4 0 0 0 0 8z" fill="#f2a864"/>
+<text x="488" y="1187" fill="#f2a864" font-family="IBM Plex Sans" font-size="14" font-weight="400">In progress</text>
+</g>
+<g id="status/Closed">
+<circle cx="605" cy="1182" r="4" fill="#85c5f6" stroke="#85c5f6" stroke-width="2"/>
+<text x="618" y="1187" fill="#85c5f6" font-family="IBM Plex Sans" font-size="14" font-weight="400">Closed</text>
+</g>
+</svg>

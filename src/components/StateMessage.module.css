@@ -1,0 +1,47 @@
+.message {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: var(--space-5);
+  text-align: center;
+}
+
+/* A message for the whole page is in the middle of the space below the heading and the filters. */
+:global(#root):has(> :global(main) > .message) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+:global(main):has(> .message) {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+}
+
+:global(main) > .message {
+  margin: auto;
+}
+
+.error {
+  border-left: 3px solid var(--color-danger);
+  background: var(--color-danger-tint);
+}
+
+.title {
+  font-size: var(--font-size-large);
+  font-weight: 600;
+}
+
+.text {
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.error .text {
+  color: var(--color-text);
+}

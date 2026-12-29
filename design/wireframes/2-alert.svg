@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#fff"/>
+<rect x="0" y="0" width="1200" height="52" fill="#e5e7ea" stroke="#9aa1a9"/>
+<text x="24" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="16" font-weight="600">SOC triage</text><text x="140" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Dashboard</text><text x="240" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Alert queue</text><text x="350" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Cases</text><text x="1060" y="32" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Analyst</text>
+<text x="24" y="92" fill="#30363c" font-family="IBM Plex Sans" font-size="22" font-weight="600">Alert title</text>
+<text x="24" y="66" fill="#30363c" font-family="IBM Plex Sans" font-size="13" font-weight="400">Back (B)       Severity, status, ID, time left</text>
+<rect x="800" y="72" width="110" height="30" fill="none" stroke="#9aa1a9"/>
+<text x="812" y="92" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Assign (A)</text>
+<rect x="920" y="72" width="110" height="30" fill="none" stroke="#9aa1a9"/>
+<text x="932" y="92" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Case (E)</text>
+<rect x="1040" y="72" width="136" height="30" fill="#e5e7ea" stroke="#9aa1a9"/>
+<text x="1052" y="92" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Close (C)</text>
+<rect x="24" y="120" width="780" height="90" fill="none" stroke="#9aa1a9"/>
+<text x="40" y="146" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">What happened, in one or two sentences</text>
+<rect x="24" y="226" width="780" height="440" fill="none" stroke="#9aa1a9"/>
+<text x="40" y="254" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Evidence timeline</text>
+<circle cx="130" cy="290" r="6" fill="none" stroke="#30363c"/><text x="44" y="295" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Time</text><text x="150" y="295" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Type and what happened</text><text x="150" y="320" fill="#30363c" font-family="IBM Plex Sans" font-size="12" font-weight="400">Label: value</text><text x="150" y="340" fill="#30363c" font-family="IBM Plex Sans" font-size="12" font-weight="400">Label: value</text>
+<circle cx="130" cy="390" r="6" fill="none" stroke="#30363c"/><text x="44" y="395" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Time</text><text x="150" y="395" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Type and what happened</text><text x="150" y="420" fill="#30363c" font-family="IBM Plex Sans" font-size="12" font-weight="400">Label: value</text><text x="150" y="440" fill="#30363c" font-family="IBM Plex Sans" font-size="12" font-weight="400">Label: value</text>
+<circle cx="130" cy="490" r="6" fill="none" stroke="#30363c"/><text x="44" y="495" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Time</text><text x="150" y="495" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">Type and what happened</text><text x="150" y="520" fill="#30363c" font-family="IBM Plex Sans" font-size="12" font-weight="400">Label: value</text><text x="150" y="540" fill="#30363c" font-family="IBM Plex Sans" font-size="12" font-weight="400">Label: value</text>
+<circle cx="130" cy="600" r="6" fill="#30363c"/>
+<text x="150" y="605" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Alert raised</text>
+<rect x="820" y="120" width="356" height="120" fill="none" stroke="#9aa1a9"/>
+<text x="836" y="146" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Next steps</text>
+<text x="836" y="172" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">1. First check</text>
+<text x="836" y="194" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="400">2. Second check</text>
+<rect x="820" y="256" width="356" height="180" fill="none" stroke="#9aa1a9"/>
+<text x="836" y="282" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Details: assignee, case, host, user, rule</text>
+<rect x="820" y="452" width="356" height="130" fill="none" stroke="#9aa1a9"/>
+<text x="836" y="478" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">Notes (N)</text>
+<rect x="820" y="598" width="356" height="68" fill="none" stroke="#9aa1a9"/>
+<text x="836" y="624" fill="#30363c" font-family="IBM Plex Sans" font-size="14" font-weight="600">History</text>
+</svg>

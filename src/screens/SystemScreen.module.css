@@ -1,0 +1,88 @@
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+/* Panels in one row are equally tall, and their content uses the whole height. */
+.columns > section {
+  display: flex;
+  flex-direction: column;
+}
+
+.stack {
+  flex: 1;
+  align-content: start;
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.actionAtBottom {
+  align-content: space-between;
+}
+
+.stack:has(> .dropArea) {
+  grid-template-rows: auto 1fr;
+}
+
+.dropArea {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-3);
+  justify-self: stretch;
+  padding: var(--space-3);
+  border: 1px dashed var(--color-border-control);
+  border-radius: var(--radius-medium);
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.dropArea:hover {
+  border-color: var(--color-accent);
+}
+
+.browse {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.phoneHint {
+  display: none;
+}
+
+.draggedOver {
+  border-color: var(--color-accent);
+  background: var(--color-accent-tint);
+}
+
+/* Lets the area itself receive the drag, so its colour does not flicker. */
+.draggedOver > * {
+  pointer-events: none;
+}
+
+.problems {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+@media (max-width: 48rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Files cannot be dragged on phones. */
+@media (max-width: 40rem) {
+  .dropHint {
+    display: none;
+  }
+
+  .phoneHint {
+    display: inline;
+  }
+}

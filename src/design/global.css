@@ -1,0 +1,174 @@
+@import '@fontsource/ibm-plex-sans/latin-400.css';
+@import '@fontsource/ibm-plex-sans/latin-500.css';
+@import '@fontsource/ibm-plex-sans/latin-600.css';
+@import '@fontsource/ibm-plex-mono/latin-400.css';
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*
+ * Every size is in rem, so this one line makes text, buttons and spacing grow together on large
+ * monitors: 16px up to 1600px wide, 19.2px at 1920px, and never more than 20px.
+ */
+html {
+  font-size: clamp(100%, 1vw, 125%);
+}
+
+/* Two widths change the layout: 64rem (tablet, tables become cards) and 40rem (phone). */
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  line-height: 1.5;
+  /* Imported alerts can contain very long words, such as host names and hashes. */
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* Everything that can be clicked shows a hand, also the x that empties a search field. */
+a,
+button,
+select,
+option,
+summary,
+[type='checkbox'],
+[type='radio'],
+::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
+button:disabled,
+select:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* For windows and messages. They come up a little, so it is clear that they are new.
+   Component styles use these variables, because the build renames animation names inside them. */
+:root {
+  --animation-appear: appear var(--duration-gentle) ease-out;
+  --animation-fade-in: fade-in var(--duration-gentle) ease-out;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  *::backdrop {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * For the last part of a screen: it uses the height that is left and scrolls inside, so everything above it
+ * stays in place. On phones and in low windows there is too little room for that, and the page scrolls.
+ */
+@media (min-width: 40.01rem) and (min-height: 40rem) {
+  #root:has(.fills-window) {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+  }
+
+  #root:has(.fills-window) > * {
+    flex: none;
+  }
+
+  #root > main:has(> .fills-window) {
+    flex: 1;
+    grid-template-rows: auto auto minmax(0, 1fr);
+    width: 100%;
+    min-height: 0;
+  }
+
+  .fills-window {
+    /* Holds texts for screen readers, which would otherwise make the page itself longer. */
+    position: relative;
+    align-self: start;
+    max-height: 100%;
+    overflow: auto;
+  }
+}
+
+/* Keeps the focused item out from under the bar that stays at the top. */
+@media (max-width: 47.99rem) {
+  html {
+    scroll-padding-top: 4rem;
+  }
+}
+
+/* Phones: easier to tap, and iPhones do not zoom in on fields with 16px text. */
+@media (max-width: 40rem) {
+  input,
+  select,
+  textarea {
+    font-size: 1rem;
+  }
+
+  /* Advice about keys, which phones do not have. */
+  .keyboard-hint {
+    display: none;
+  }
+}

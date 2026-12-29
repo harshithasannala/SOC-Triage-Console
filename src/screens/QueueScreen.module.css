@@ -1,0 +1,159 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.filters > :first-child {
+  flex: 1 1 14rem;
+  max-width: 22rem;
+}
+
+/* Only phones have the button. On wider screens the filters are always visible. */
+.filterToggle {
+  display: none;
+}
+
+.moreFilters {
+  display: contents;
+}
+
+.queue {
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.targets {
+  min-width: 12rem;
+  color: var(--color-text-secondary);
+}
+
+/* Only the rows scroll. The buttons, the column names and the page numbers stay in place. */
+@media (min-width: 40.01rem) and (min-height: 40rem) {
+  .queue {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .queue > * {
+    flex: none;
+  }
+
+  .queue > .rows {
+    flex: 0 1 auto;
+    min-height: 0;
+    overflow: auto;
+    /* Keeps the whole focused row visible, between the column names and the page numbers. */
+    scroll-padding: 4.5rem 0 3rem;
+  }
+
+  .rows thead {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    /* The border of a table does not move with a heading that stays in place. */
+    box-shadow: inset 0 -1px 0 var(--color-border-subtle);
+  }
+
+  .queue > nav {
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  /* Messages appear above the page numbers, which are always visible here. */
+  :global(:root):has(.rows) {
+    --toast-bottom: 5.5rem;
+  }
+}
+
+/* The rest of a card is below its title. */
+@media (min-width: 40.01rem) and (max-width: 63.99rem) and (min-height: 40rem) {
+  .queue > .rows {
+    scroll-padding: 6rem 0;
+  }
+}
+
+@media (max-width: 40rem) {
+  .filters > :first-child {
+    flex-basis: 10rem;
+    max-width: none;
+  }
+
+  .filterToggle {
+    display: inline-flex;
+  }
+
+  .moreFilters {
+    display: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+    width: 100%;
+  }
+
+  .moreFilters.isOpen {
+    display: grid;
+  }
+
+  .moreFilters > fieldset,
+  .moreFilters > button {
+    grid-column: 1 / -1;
+  }
+
+  /* The highlighted row is for the keyboard. On phones the actions appear for ticked alerts,
+     at the bottom of the screen, near the thumb. */
+  .toolbar {
+    display: none;
+  }
+
+  .toolbar.hasSelection {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 6;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    padding: var(--space-2) var(--space-4) var(--space-4);
+    border-top: 1px solid var(--color-border-control);
+    border-bottom: 0;
+    background: var(--color-raised);
+    box-shadow: var(--shadow-raised);
+  }
+
+  .targets {
+    align-self: center;
+    min-width: 0;
+    color: var(--color-text);
+    font-weight: 600;
+  }
+
+  .clearSelection {
+    grid-column: 2 / -1;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .toolbar button {
+    padding: 0 var(--space-2);
+  }
+
+  /* Room for the bar below the last alert, and around the focused item. */
+  .queue:has(.hasSelection) {
+    margin-bottom: 7rem;
+  }
+
+  :global(html):has(.hasSelection) {
+    scroll-padding-bottom: 8rem;
+  }
+}

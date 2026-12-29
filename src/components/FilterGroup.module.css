@@ -1,0 +1,68 @@
+.group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.legend {
+  margin-bottom: var(--space-1);
+  padding: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 500;
+}
+
+.options {
+  display: flex;
+}
+
+.option {
+  min-height: 2rem;
+  margin-left: -1px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--color-border-control);
+  background: transparent;
+  cursor: pointer;
+  transition: background-color var(--duration-quick) ease-out;
+}
+
+.option:first-child {
+  margin-left: 0;
+  border-radius: var(--radius-small) 0 0 var(--radius-small);
+}
+
+.option:last-child {
+  border-radius: 0 var(--radius-small) var(--radius-small) 0;
+}
+
+.option:hover {
+  background: var(--color-hover);
+}
+
+.option[aria-pressed='true'] {
+  z-index: 1;
+  border-color: var(--color-accent);
+  background: var(--color-accent-tint);
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.option:focus-visible {
+  z-index: 2;
+}
+
+@media (max-width: 40rem) {
+  .option {
+    flex: 1 1 auto;
+    min-height: 2.75rem;
+    padding: 0 var(--space-1);
+  }
+}
+
+/* Tablets are used with fingers too, whatever their width. */
+@media (pointer: coarse) {
+  .option {
+    min-height: 2.75rem;
+  }
+}

@@ -1,0 +1,16 @@
+.done {
+  color: var(--color-response-done);
+}
+
+.taken {
+  color: var(--color-response-taken);
+}
+
+.soon {
+  color: var(--color-response-soon);
+}
+
+.overdue {
+  color: var(--color-response-overdue);
+  font-weight: 600;
+}

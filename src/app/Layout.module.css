@@ -1,0 +1,178 @@
+.skip {
+  position: absolute;
+  top: -4rem;
+  left: var(--space-4);
+  z-index: 20;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.skip:focus {
+  top: var(--space-2);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.25rem;
+  padding: 0 var(--space-5);
+  border-bottom: 1px solid var(--color-border-subtle);
+  background: var(--color-surface);
+}
+
+.menuButton {
+  display: none;
+}
+
+/* On wide screens the menu is simply part of the bar. */
+.menu {
+  display: contents;
+}
+
+.product {
+  margin-right: var(--space-4);
+  font-size: var(--font-size-large);
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  align-self: stretch;
+  gap: var(--space-1);
+  margin-right: auto;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-3);
+  border-bottom: 2px solid transparent;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+.link:focus-visible {
+  outline-offset: -2px;
+}
+
+.current {
+  border-bottom-color: var(--color-accent);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  max-width: 128rem;
+  margin: 0 auto;
+  padding: var(--space-5);
+}
+
+.main:focus {
+  outline: none;
+}
+
+/* Tablets keep the links in the bar, with a little less space. */
+@media (max-width: 63.99rem) {
+  .top {
+    gap: var(--space-2);
+    padding: 0 var(--space-4);
+  }
+
+  .product {
+    margin-right: 0;
+  }
+
+  .link {
+    padding: 0 var(--space-2);
+  }
+}
+
+/* Phones: one line that stays in view, with everything else behind "Menu". */
+@media (max-width: 47.99rem) {
+  .top {
+    position: sticky;
+    top: 0;
+    z-index: 8;
+    min-height: 3.5rem;
+  }
+
+  .product {
+    margin-right: auto;
+  }
+
+  .menuButton {
+    display: inline-flex;
+    min-height: 2.75rem;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    gap: var(--space-3);
+    max-height: calc(100vh - 3.5rem);
+    padding: var(--space-2) var(--space-4) var(--space-4);
+    overflow-y: auto;
+    border-bottom: 1px solid var(--color-border-control);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-raised);
+  }
+
+  .menu.isOpen {
+    display: grid;
+  }
+
+  .nav {
+    display: grid;
+    margin-right: 0;
+  }
+
+  .link {
+    min-height: 3rem;
+    padding: 0 var(--space-3);
+    border-bottom: 0;
+    border-left: 3px solid transparent;
+    font-size: 1rem;
+  }
+
+  .current {
+    border-left-color: var(--color-accent);
+    background: var(--color-accent-tint);
+  }
+
+  .menu > button {
+    justify-content: flex-start;
+    min-height: 3rem;
+  }
+
+  .menu :global(.visually-hidden) {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 7;
+    background: rgb(0 0 0 / 60%);
+  }
+}
+
+@media (max-width: 40rem) {
+  .main {
+    padding: var(--space-4);
+  }
+}

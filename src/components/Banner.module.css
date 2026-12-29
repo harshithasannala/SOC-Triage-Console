@@ -1,0 +1,29 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  border-left: 3px solid;
+}
+
+.warning {
+  border-color: var(--color-warning);
+  background: var(--color-warning-tint);
+}
+
+.success {
+  border-color: var(--color-success);
+  background: var(--color-success-tint);
+}
+
+.danger {
+  border-color: var(--color-danger);
+  background: var(--color-danger-tint);
+}
+
+@media (max-width: 40rem) {
+  .banner {
+    flex-wrap: wrap;
+  }
+}
